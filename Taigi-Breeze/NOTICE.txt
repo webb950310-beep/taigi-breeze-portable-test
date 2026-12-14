@@ -1,0 +1,18 @@
+Research build for Taigi. Not an official MediaTek or Mozilla release.
+Breeze ASR 26 by MediaTek Research. Apache-2.0.
+https://huggingface.co/MediaTek-Research/Breeze-ASR-26
+The included third-party Q4_K quantization (ko88201) has been renamed breeze.bin.
+https://huggingface.co/ko88201/ggml-breeze-asr-26-q4_k
+SHA256 39f53dd4369d6f182778533e49609087440880d56fdab5e637c30e0a287624a3
+whisper.cpp and ggml, MIT. Unmodified v1.8.2 cross-compiled with MinGW-w64 and static runtime.
+https://github.com/ggml-org/whisper.cpp/tree/v1.8.2
+Node.js v22.24.0 win-x64 official executable, see licenses/Node.txt
+https://nodejs.org/dist/v22.24.0/
+Firefox Translations Mozilla zh_hant-en and zh-en models, MPL-2.0. Source paths and hashes in licenses/Mozilla-sources.json
+https://github.com/mozilla/translations
+Bergamot translator v0.4.9, MPL-2.0, source available from https://github.com/browsermt/bergamot-translator and https://registry.npmjs.org/@browsermt/bergamot-translator/-/bergamot-translator-0.4.9.tgz
+The translation worker's .cjs adaptation is included as source with file URL handling modified for Windows (readFile(URL), pathToFileURL).
+OpenCC-JS 1.4.2 included with licenses under models/opencc. https://github.com/nk2028/opencc-js
+CV04 from Mozilla Common Voice nan-tw CC0-1.0, converted to 16 kHz mono PCM WAV via FFmpeg.
+https://verbumlocale.org/c/cvtaigi-03-001
+https://verbumlocale.org/a/cv_taigi/common_voice_nan-tw_38077902.mp3

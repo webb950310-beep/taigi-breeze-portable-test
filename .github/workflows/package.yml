@@ -1,0 +1,16 @@
+name: Package offline build
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 assemble.py
+      - run: gh release upload v0.10.0 Taigi-Breeze-Windows-x64.zip SHA256SUMS.txt
+        env:
+          GH_TOKEN: ${{ github.token }}

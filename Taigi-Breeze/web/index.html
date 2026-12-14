@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1555ad"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="stylesheet" href="./style.css"><title>台語即時翻譯｜雙模型預覽</title></head><body><main>
+<header><span class="logo" aria-hidden="true">聲</span><h1>台語即時翻譯</h1><small>可攜版</small></header>
+<nav aria-label="翻譯模式"><button data-mode="voice" aria-pressed="true">台語語音</button><button data-mode="zh-en" aria-pressed="false">中文 → 英文</button><button data-mode="en-zh" disabled title="預覽未開放" aria-pressed="false">英文 → 中文</button></nav>
+<div id="voice"><div class="sTools">
+   <button id="sRecord" disabled class="primary" data-icon="mic">開始聆聽</button>
+   <label id="sLoad" tabindex="0" role="button" hidden>選音檔<input hidden type="file" id="sFile" accept="audio/*"></label>
+   <button id="sample">試聽範例</button>
+  </div>
+  <audio id="sPlayer" controls hidden preload="metadata"></audio>
+  <div id="sSendRow" hidden>
+<input type="checkbox" hidden id="sYating">   <button id="sRun" class="primary">只用 Breeze 辨識</button>
+  </div>
+  <p id="sHint"></p>
+  <div id="sStatus" role="status">讀取中…</div>
+ <div class="sRow sTitle"><h2>選擇中文</h2><button id="sReject" class="outline">自己填中文</button></div>
+ <div id="sCards"></div>
+ </div>
+<section id="sEditor"><div class="label"><label for="sText" id="sLabel">繁體中文</label><button id="sCopy">複製</button></div>
+<textarea id="sText" placeholder="說台語，或在這裡輸入中文"></textarea>
+<button id="punctuate" hidden>試用逗號斷句</button><div class="label"><small id="sCheck"></small><small id="sCount"></small></div></section>
+<section id="sEnglish" class="translation"><div class="label"><h2>英文</h2><button id="copyResult">複製</button></div><div id="sEnglishResults" role="status"></div></section>
+<div class="actions"><button id="play">播放英文</button><button id="sClear">清除</button></div>
+<p id="status" role="status"></p>
+<details><summary>使用說明與隱私</summary><p>請先用 1 至 12 秒的音檔，或錄一段短句。選取中文後會在本機自動翻譯，可直接編輯中文。範例為 CC0 真人錄音，每次均重新辨識。英翻中請使用正式版。播放語音使用瀏覽器，部分語音可能需要網路。</p><p>公開版只使用本機辨識與翻譯。</p></details></main><script src="./app.js"></script></html>

@@ -1,0 +1,402 @@
+{
+  "Taigi-Breeze/CHECK.bat": [
+    null,
+    "fff788f95b8ae22dcc0a2d83f51e0a13e40d5d6920425a27ba9d50e08b961818"
+  ],
+  "Taigi-Breeze/COMPAT.bat": [
+    null,
+    "a3d8eafc4f8b93cd67a82ff4edd2ae259c7a09f16c459224739c4cd03dfa20c2"
+  ],
+  "Taigi-Breeze/NOTICE.txt": [
+    null,
+    "16b3aec41eedebd436b1a8ce4116541d6e0cfe4a93949d8dd9b868ae21b3d68f"
+  ],
+  "Taigi-Breeze/README.txt": [
+    null,
+    "92e94e440e3913f44b5eed250e420974c9336da408c9566f968ca7ae9235aaae"
+  ],
+  "Taigi-Breeze/START.bat": [
+    null,
+    "1db2450f08e315bb00b9bfb6723432d494ec4ceb7b0f1aa293b00788805bcf2d"
+  ],
+  "Taigi-Breeze/STOP.bat": [
+    null,
+    "ffbef154a72b99be95e580327f3c9a364af8b6463d161497a3384783aeefffcb"
+  ],
+  "Taigi-Breeze/cpu.c": [
+    null,
+    "2016958f059fb15d072d7172b7c897307bf007b506f3bac02d792a22c2f9a43f"
+  ],
+  "Taigi-Breeze/licenses/Apache-2.0": [
+    null,
+    "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  ],
+  "Taigi-Breeze/licenses/Breeze-ASR-26.md": [
+    null,
+    "cd6e9b99b4572c20b291ae22c61800b1acd98e499cef1e57861c666b1883c8a6"
+  ],
+  "Taigi-Breeze/licenses/CC0-1.0": [
+    null,
+    "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  ],
+  "Taigi-Breeze/licenses/GPL-3": [
+    null,
+    "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  ],
+  "Taigi-Breeze/licenses/MPL-2.0": [
+    null,
+    "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+  ],
+  "Taigi-Breeze/licenses/MinGW.txt": [
+    null,
+    "50e5bb66d222c7d4692c2d13670ddcd3664779358e389a026b69a0e0e18e7be5"
+  ],
+  "Taigi-Breeze/licenses/Mozilla-sources.json": [
+    null,
+    "eb55b9f306a97cf5448a46b636dbbb9c92f75043b1946693e54638aebe2c34e7"
+  ],
+  "Taigi-Breeze/licenses/Node.txt": [
+    null,
+    "8cc9bb466b19fc7e7cc99d03e9df1132021fda8b01eea2624c58bb372dbef576"
+  ],
+  "Taigi-Breeze/licenses/ggml-breeze-asr-26-q4_k.md": [
+    null,
+    "e115808c3453ea305a0c550b82193bd925ab61b698431deaef5b2b9bcf430d98"
+  ],
+  "Taigi-Breeze/licenses/whisper.txt": [
+    null,
+    "e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d"
+  ],
+  "Taigi-Breeze/models/breeze.bin": [
+    "https://huggingface.co/ko88201/ggml-breeze-asr-26-q4_k/resolve/main/ggml-breeze-asr-26-q4_k.bin",
+    "39f53dd4369d6f182778533e49609087440880d56fdab5e637c30e0a287624a3"
+  ],
+  "Taigi-Breeze/models/opencc/CHANGELOG.md": [
+    null,
+    "6906678ecac84f11300eb0684d85ee71d717c79414cdf77f6922873f5934b863"
+  ],
+  "Taigi-Breeze/models/opencc/LICENSE": [
+    null,
+    "960f7fc16d8baa126802316a7df9078a383af4fb6bc60033adb28e85c08d5e5e"
+  ],
+  "Taigi-Breeze/models/opencc/LICENSES/Apache-2.0.txt": [
+    null,
+    "b534e465949558eec2597b04f5092b5e161236a68dfbfd04d547592ac3964308"
+  ],
+  "Taigi-Breeze/models/opencc/README-zh-CN.md": [
+    null,
+    "95d8b040964155727eb417f20a107b4f9630e32a6a81e398efeb819443b18520"
+  ],
+  "Taigi-Breeze/models/opencc/README-zh-TW.md": [
+    null,
+    "314871d3fdab87aca49bfe109252559a75a4a400cc3a8165ffb08c03d60a518b"
+  ],
+  "Taigi-Breeze/models/opencc/README.md": [
+    null,
+    "f382e67ee8ea689c0fccadf61fe1ef32491928fafb7939ef24d0bfbc527f4834"
+  ],
+  "Taigi-Breeze/models/opencc/THIRD_PARTY_LICENSES.md": [
+    null,
+    "42c7dbe71c178fcca97ba945e9ac9ff360fb69bbfea4cb50556f6c65bfa59806"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm/cn2t.js": [
+    null,
+    "f11354bf1dc5fdc4a53a5cfbf8808fe832bc27640a69d96fb60e547090010214"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm/full.js": [
+    null,
+    "855e5c95f90dbe114649f09359aedfaded676cc4a37f55b075ac10199d0b3561"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm/t2cn.js": [
+    null,
+    "b78e83f940e73a022d8d996333e924edf07aa5b6133b8cddd46fbbff1ac339b6"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/core.js": [
+    null,
+    "5675706adcebf6a524dc016548b8e61a9b086b4ae4caf8ec4e84d6753024b168"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/CJK_Compatibility_Ideographs.js": [
+    null,
+    "b770f457ac89a58bf621aba22baa0a5da2ae46bfc57869aa1e8a8880664683c9"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKPhrases.js": [
+    null,
+    "d0a1e20c5dd94bc434ff9ccc2f5c3865a9700c12384565d754f0cb6ba5607ab7"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKPhrasesRev.js": [
+    null,
+    "25df00b20075c984cb37aecf72e00986d55afc8a35d55d59a2ff3a24fd8e99af"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKVariants.js": [
+    null,
+    "dc1547a9d03d32cf6075807c25eb06b7363ee7985c07865ce8111c87f190460e"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKVariantsPhrases.js": [
+    null,
+    "bc883752fae231478cf1528f33dd9d585409a18526966e2470d7313287ae86aa"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKVariantsRev.js": [
+    null,
+    "c3ccd8ffe34d06a90fea6dbb5c6ce1ad3f09bba5fece3a01e6250250b550b999"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/HKVariantsRevPhrases.js": [
+    null,
+    "1353060268182b4ac268425993b9150263199983a807ba880d9ef46b7c6a4bc4"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/JPShinjitaiCharacters.js": [
+    null,
+    "e481f5643db66c689088bdf0d7e2bbad3c00476e1a06fcd2144961a4a2bed091"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/JPShinjitaiCharactersRev.js": [
+    null,
+    "3cf382f345d5c5a0864c2be6b53738182c7d1bbb4ad79c8d8907d964e4ea9c22"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/JPShinjitaiPhrases.js": [
+    null,
+    "bf26c5719fde907e4cc79431e14a613017017fcd7a5bd3b565e569563e1f4ebb"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/STCharacters.js": [
+    null,
+    "6252e30c5e5d871d77e7f7acfaa5d3697f7fb9ac844752439ceb53e9eeaecbc7"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/STPhrases.js": [
+    null,
+    "37f40ed90e91a68730cc3631ea6327307e46364efe4daa3cca0ecf6c96af708b"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/STPhrases_GeneratedFromRegionalPhrases.js": [
+    null,
+    "4495f36f93cfca00e0c0eed81a519fbe26fd86bb8182b023bc727fb2a9a96c03"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TSCharacters.js": [
+    null,
+    "85aee197470c6fa5fce207b4d1fe17b178eb8075b622133cd0eaa3c7d75fe16c"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TSPhrases.js": [
+    null,
+    "d3cb6c2d1d08f8b1ccd808f4b913877b41ec1905f4c8f04299d0ddfcde623f4e"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWPhrases.js": [
+    null,
+    "3d2be425ab11c422a3ce29fa53e4558ea4ff190f27eab45ddce470340715e0a9"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWPhrasesRev.js": [
+    null,
+    "68159452847b7c6387822817b845e5b5a69293a8ea0112badf1195e9659a68a1"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWVariants.js": [
+    null,
+    "dfbfeaef45840a9fe24f582ba8870b13b4c98adcc88d50959e7c76c687e8ce9e"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWVariantsPhrases.js": [
+    null,
+    "67675a603377832c8875912652e56a96b8451e34d397f5a267814f1ab222014e"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWVariantsRev.js": [
+    null,
+    "1af525545ae3013361418b3c580317e79e05295775354916b8045c10d870dff2"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/dict/TWVariantsRevPhrases.js": [
+    null,
+    "34c21b13a81d3cfce3faae4028450a0c2930a8bdc02f450b783bb5e378611ea8"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/cn.js": [
+    null,
+    "4edd11dbc2742a2ad0522813ee3e07fb0c541a293b530b547f577de0fd03eb0a"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/hk.js": [
+    null,
+    "633f18fb19d6365ec892f160b6a07158f9a2b2b7ad3e8a6b4f2607929ca0eb86"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/hkp.js": [
+    null,
+    "ed04649440d0ec92ce22d4e08254e42d563e8274ab9943ba5a6c959077400e47"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/index.js": [
+    null,
+    "b44e9c58dd80dcc38920537eed40a50a5bf157fe116eff543b32f266173e977b"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/jp.js": [
+    null,
+    "faa626eac080bdbbe1784c25e0c6305d3048fccfb73bfd518f7048ae3f8689a7"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/tw.js": [
+    null,
+    "dce422d77f788334ab4a46b07424f6cf4b4ab68093d315b62405ca6ffa10ffb8"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/from/twp.js": [
+    null,
+    "8c934f736e3c862a771f5d74291092aaee485a16df10db428c73185fbaa4772f"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/preset/cn2t.js": [
+    null,
+    "b5d78faffcc3c9152cf79a1996f64430dd417918d52494f4d7386906fb6c8d19"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/preset/full.js": [
+    null,
+    "e6bd231311affaa7c3a099e2d535617fe5310a3b8a6c11b63b80b8abfb2b7fc5"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/preset/t2cn.js": [
+    null,
+    "f31d0644943a8967420cfe7c946fc04dc3d20e5d0c0669b5bcc4dc999dfe8090"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/cn.js": [
+    null,
+    "0dfc73909d20c1e15ef74522f83e0e7c53f78cb8d55fb248ff3ccf6954ddfa23"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/hk.js": [
+    null,
+    "91b959648772b23a2df3da1eb091173810c24ee2a00a0505944761b1fd1cbeac"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/hkp.js": [
+    null,
+    "08d10efa19293d019a2256ddbf67bb9bfb730c72daebcc857a826a719ab475ad"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/index.js": [
+    null,
+    "b44e9c58dd80dcc38920537eed40a50a5bf157fe116eff543b32f266173e977b"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/jp.js": [
+    null,
+    "7950e6a206dee07730e607f95ab79ccf3d7399cc920d5104788bf8a7493910a5"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/tw.js": [
+    null,
+    "24761e67af91299c80ee1336f2552c6f4e7bdece77f6e35a3c1a492e2b10cbed"
+  ],
+  "Taigi-Breeze/models/opencc/dist/esm-lib/to/twp.js": [
+    null,
+    "c06d155a6c69add0c67c5fcf305159efda6988f9a7725347955a27d5ae5efde1"
+  ],
+  "Taigi-Breeze/models/opencc/dist/umd/cn2t.js": [
+    null,
+    "d66d920069ab526db08c6f2bc15fcf6feb7d07de3cf98e7e27c0aaf7d136baee"
+  ],
+  "Taigi-Breeze/models/opencc/dist/umd/full.js": [
+    null,
+    "95b04abf136d9c28263773bb7d357eac80b7954d101efd23c4d09c737d3d379e"
+  ],
+  "Taigi-Breeze/models/opencc/dist/umd/package.json": [
+    null,
+    "8005a3491db7d92f36ac66369861589f9c47123d3a7c71e643fc2c06168cd45a"
+  ],
+  "Taigi-Breeze/models/opencc/dist/umd/t2cn.js": [
+    null,
+    "5009384a6bdc904babee967a8bb9928e3c92288ec8a89ed036d53257e74cd8ab"
+  ],
+  "Taigi-Breeze/models/opencc/package.json": [
+    null,
+    "69e19b15f39d716b4c209ad928e32e8c04084d7d8ee06aac642f89d067308a64"
+  ],
+  "Taigi-Breeze/models/opencc/types/core.d.ts": [
+    null,
+    "a4844433ec45fdbc5e0ee1b56017c7690a803138569a22523e6a4b5aaa7edb0c"
+  ],
+  "Taigi-Breeze/models/opencc/types/full.d.ts": [
+    null,
+    "fc65f175bb8fdfce91e1cc8b846682bc9d689e97cf76788da27dcfdc62b4ec40"
+  ],
+  "Taigi-Breeze/models/opencc/types/preset.d.ts": [
+    null,
+    "432fad36d6fa7eafffb017f56246c873f8c7cf07db58efc484a089bb1b058b84"
+  ],
+  "Taigi-Breeze/models/package/README.md": [
+    null,
+    "a682bd6680c72d441252dd3b6cc819ccdba8ec09f148e496f37757d75a2011c2"
+  ],
+  "Taigi-Breeze/models/package/main.js": [
+    null,
+    "bd87a583a14525cd101fb31bd0ed08d1a9ea36cf09e585267a5166789e310cd7"
+  ],
+  "Taigi-Breeze/models/package/package.json": [
+    null,
+    "fc2ba60606309cfd77f10d127ee67b99acf429a01c0a94b5ef235219cba5f894"
+  ],
+  "Taigi-Breeze/models/package/translator.js": [
+    null,
+    "b46f0ccf834392caf097cf4eed968d72e3ec8a855faaabe1b57bcc5f661994a5"
+  ],
+  "Taigi-Breeze/models/package/worker/bergamot-translator-worker.js": [
+    null,
+    "748b2418418a2ffc6e70721aeb10098d8e6fb589ea156b91f4ae8bc3490d8f7a"
+  ],
+  "Taigi-Breeze/models/package/worker/bergamot-translator-worker.wasm": [
+    null,
+    "95a2b58dd6773bf1b3f345d71f9149928b9f75f4ec9c9064c0b3e42c298671b2"
+  ],
+  "Taigi-Breeze/models/package/worker/translator-worker.cjs": [
+    null,
+    "4c320d96ace2a820cffef20eb12adcf328e8ce52d6478223bdf0c358be64d8d1"
+  ],
+  "Taigi-Breeze/models/package/worker/translator-worker.js": [
+    null,
+    "90257af9ee0758983501bdce77ca7ec168cd7360d4689298c20a81b0251d6b62"
+  ],
+  "Taigi-Breeze/models/zh-en/lexicalShortlist": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/lex.50.50.zhen.s2t.bin.gz",
+    "cdcad3592dc2bc4676c34c4d37203f7649ee989195cf083cbb60f1ea011f976b"
+  ],
+  "Taigi-Breeze/models/zh-en/model": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/model.zhen.intgemm.alphas.bin.gz",
+    "3535442962ec8f4a553cc19b206befcac689ee9cddaea44fa91e21527fc30ac2"
+  ],
+  "Taigi-Breeze/models/zh-en/vocab": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh-en/cjk_icu_base_LQeOIbF7Sbq3XA8lsRPotw/exported/vocab.zhen.spm.gz",
+    "dff594318ab7d8b7b60b844ab98ebe6b932ae8045fab15235404c787715965b3"
+  ],
+  "Taigi-Breeze/models/zh_hant-en/lexicalShortlist": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/lex.50.50.zh_hanten.s2t.bin.gz",
+    "aa7daf6cfc85c0cd2c10e2944d66f6da55497c9c6408789f3adfded4074c2fb1"
+  ],
+  "Taigi-Breeze/models/zh_hant-en/model": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/model.zh_hanten.intgemm.alphas.bin.gz",
+    "0aee91790894458f5d367551f6edcd4c9cb97852c34f221bcbf9f4701ebcf0cd"
+  ],
+  "Taigi-Breeze/models/zh_hant-en/srcVocab": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/srcvocab.zh_hanten.spm.gz",
+    "5cc6a76611dbf86219f109141533606b15ecb34eee83673bb86b2c16b14734db"
+  ],
+  "Taigi-Breeze/models/zh_hant-en/trgVocab": [
+    "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models/zh_hant-en/zh_hant_openlid_zh_tw_lr0002_WJi5Ozi7SZWC6hgfD5GhTA/exported/trgvocab.zh_hanten.spm.gz",
+    "7bf002db37c10d3b114cc5588d7fdcb16c57d0fd1e2c34354c22cc9f0b6c3c29"
+  ],
+  "Taigi-Breeze/runtime/base.exe": [
+    null,
+    "9bc1740cda2b8a1f7adf00ccba3eb2ec3318386ac4529946b06f36dac1a5a9aa"
+  ],
+  "Taigi-Breeze/runtime/cpu.exe": [
+    null,
+    "35569517902284b52b6d61b9ae295048026b21db2a598cd465dcc83a9bbd1f3f"
+  ],
+  "Taigi-Breeze/runtime/fast.exe": [
+    null,
+    "deb3b04a0c3a9690cb0818fa05a3721f3329db3ca042a1f8b7cdb124ea713d16"
+  ],
+  "Taigi-Breeze/runtime/node.exe": [
+    "https://nodejs.org/dist/v22.24.0/win-x64/node.exe",
+    "f691be7921d1e32d13307f3ed4ef16958d2ea36b69586c5a51043cbd220ca825"
+  ],
+  "Taigi-Breeze/server.cjs": [
+    null,
+    "5453ded8d057db886fce06971aeca422a7b9fc1552c9121c00b50ed1db0ed9a4"
+  ],
+  "Taigi-Breeze/test.wav": [
+    null,
+    "69478d8cc07eabd86094d930db4fefb67257d3b274a2960416ccd9a62e2d0d6b"
+  ],
+  "Taigi-Breeze/translate.cjs": [
+    null,
+    "8d0980da71e7abbd90b9b2d1111023d7d703e90506e817b733deb9063589cb39"
+  ],
+  "Taigi-Breeze/web/app.js": [
+    null,
+    "28897f501a5a0e7b6287ae221a4357f275ce97dfafce8038ee422c61f823aec2"
+  ],
+  "Taigi-Breeze/web/index.html": [
+    null,
+    "b22c7a821f783784e7eb8fa1093097c972de18c51276e88130a8ee1f7eef387d"
+  ],
+  "Taigi-Breeze/web/style.css": [
+    null,
+    "f4142e8a43b27525ea824a290770e86d84cc065151c0eebdd823a60ca56daeb5"
+  ]
+}
